@@ -27,7 +27,7 @@ const steps = [
   {
     step: "6",
     title: "Notation & réputation",
-    text: "Les deux côtés se notent. Le vendeur gagne des points UZP, des badges et monte dans le classement.",
+    text: "Les deux côtés se notent. Le vendeur gagne des points WZP, des badges et monte dans le classement.",
   },
 ];
 
