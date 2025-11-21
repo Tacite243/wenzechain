@@ -12,7 +12,7 @@ export default function StatsStrip() {
             </p>
             <p className="mt-1 text-slate-400">
               Transactions informelles estimées / jour sur réseaux sociaux à Goma
-              (objectif : en sécuriser une partie via UzishaChain).
+              (objectif : en sécuriser une partie via Wenze).
             </p>
           </div>
           <div>
@@ -30,7 +30,7 @@ export default function StatsStrip() {
             </p>
             <p className="mt-1 text-slate-400">
               Réputation numérique actuelle presque nulle, future traçable via
-              Cardano grâce à UzishaChain.
+              Cardano grâce à Wenze.
             </p>
           </div>
         </div>

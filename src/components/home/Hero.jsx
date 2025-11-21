@@ -10,23 +10,19 @@ export default function Hero() {
       <div className="relative mx-auto flex max-w-6xl flex-col gap-12 px-4 pb-16 pt-10 sm:px-6 sm:pt-16 lg:flex-row lg:items-center lg:pb-24 lg:pt-20 lg:px-8">
         {/* Texte principal */}
         <div className="max-w-xl space-y-6">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[11px] font-medium text-slate-200">
-            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            Hackathon Cardano • Goma, Nord-Kivu
-          </div>
-
+        
           <h1 className="text-3xl font-bold tracking-tight text-slate-50 sm:text-4xl lg:text-5xl">
-            Le marché en ligne de Goma,
-            <span className="block bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-400 bg-clip-text text-transparent">
-              sécurisé par la blockchain Cardano.
-            </span>
+              Le marché digital de Goma,
+          <span className="block bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-400 bg-clip-text text-transparent">
+                sécurisé par la blockchain Cardano.
+          </span>
           </h1>
 
           <p className="text-sm leading-relaxed text-slate-300 sm:text-base">
-            UzishaChain transforme les ventes WhatsApp, Facebook et TikTok en
-            transactions traçables, protégées par un escrow intelligent sur Cardano.
-            Acheteurs, vendeurs et promoteurs gagnent enfin une vraie réputation
-            numérique.
+            WENZE organise et sécurise les ventes qui se passent déjà sur WhatsApp,
+            Facebook et TikTok. Grâce à l’escrow Cardano, chaque échange devient
+              transparent, traçable et protégé.
+
           </p>
 
           {/* Boutons d'action */}

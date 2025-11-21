@@ -40,7 +40,7 @@ export default function FeatureGrid() {
             On ne change pas les habitudes, on leur donne enfin un cadre fiable.
           </p>
           <p className="text-sm text-slate-400 sm:text-base">
-            UzishaChain part de la réalité des jeunes de Goma : le téléphone est
+            Wenze part de la réalité des jeunes de Goma : le téléphone est
             déjà l’outil de travail. On ajoute juste une couche de transparence,
             de sécurité et de réputation, sans compliquer la vie.
           </p>
