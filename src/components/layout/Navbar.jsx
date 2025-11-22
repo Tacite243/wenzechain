@@ -31,9 +31,12 @@ export default function Navbar() {
 
         {/* Boutons Desktop */}
         <div className="hidden items-center gap-2 sm:flex">
-          <button className="rounded-xl px-3 py-1.5 text-xs font-medium text-slate-200 ring-1 ring-slate-700 hover:bg-slate-800">
+          <a
+            href="/login"
+            className="rounded-xl px-3 py-1.5 text-xs font-medium text-slate-200 ring-1 ring-slate-700 hover:bg-slate-800"
+          >
             Se connecter
-          </button>
+          </a>
           <button className="rounded-xl bg-indigo-500 px-3 py-1.5 text-xs font-semibold text-white shadow-md shadow-indigo-500/40 hover:bg-indigo-400">
             Lancer l’app
           </button>
@@ -57,9 +60,12 @@ export default function Navbar() {
 
           <hr className="border-slate-700/60 my-2" />
 
-          <button className="w-full rounded-xl px-3 py-2 text-xs font-medium text-slate-200 ring-1 ring-slate-700 hover:bg-slate-800">
+          <a
+            href="/login"
+            className="flex w-full justify-center rounded-xl px-3 py-2 text-xs font-medium text-slate-200 ring-1 ring-slate-700 hover:bg-slate-800"
+          >
             Se connecter
-          </button>
+          </a>
 
           <button className="w-full rounded-xl bg-indigo-500 px-3 py-2 text-xs font-semibold text-white shadow-md shadow-indigo-500/40 hover:bg-indigo-400">
             Lancer l’app

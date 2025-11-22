@@ -34,7 +34,7 @@ export default function FeatureGrid() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl space-y-3">
           <h2 className="text-sm font-semibold uppercase tracking-wide text-indigo-400">
-            Pourquoi UzishaChain
+            Pourquoi Wenze
           </h2>
           <p className="text-2xl font-bold text-slate-50 sm:text-3xl">
             On ne change pas les habitudes, on leur donne enfin un cadre fiable.
