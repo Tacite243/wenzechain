@@ -32,7 +32,7 @@ export default function Navbar() {
         {/* Boutons Desktop */}
         <div className="hidden items-center gap-2 sm:flex">
           <a
-            href="/login"
+            href="/Login"
             className="rounded-xl px-3 py-1.5 text-xs font-medium text-slate-200 ring-1 ring-slate-700 hover:bg-slate-800"
           >
             Se connecter
@@ -61,7 +61,7 @@ export default function Navbar() {
           <hr className="border-slate-700/60 my-2" />
 
           <a
-            href="/login"
+            href="/Login"
             className="flex w-full justify-center rounded-xl px-3 py-2 text-xs font-medium text-slate-200 ring-1 ring-slate-700 hover:bg-slate-800"
           >
             Se connecter
