@@ -1,9 +1,6 @@
 export default function StatsStrip() {
   return (
-    <section
-      id="stats"
-      className="border-t border-white/10 bg-slate-950 py-8"
-    >
+    <section id="stats" className="border-t border-white/10 bg-slate-950 py-8">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-6 rounded-2xl border border-white/10 bg-slate-900/70 p-5 text-center text-xs text-slate-200 sm:grid-cols-3 sm:text-sm">
           <div>
@@ -11,8 +8,8 @@ export default function StatsStrip() {
               1 200+
             </p>
             <p className="mt-1 text-slate-400">
-              Transactions informelles estimées / jour sur réseaux sociaux à Goma
-              (objectif : en sécuriser une partie via Wenze).
+              Transactions informelles estimées / jour sur réseaux sociaux à
+              Goma (objectif : en sécuriser une partie via Wenze).
             </p>
           </div>
           <div>

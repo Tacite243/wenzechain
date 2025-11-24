@@ -66,9 +66,7 @@ export default function StepsSection() {
                   {s.title}
                 </h3>
               </div>
-              <p className="text-xs leading-relaxed text-slate-400">
-                {s.text}
-              </p>
+              <p className="text-xs leading-relaxed text-slate-400">{s.text}</p>
             </div>
           ))}
         </div>

@@ -40,9 +40,9 @@ export default function FeatureGrid() {
             On ne change pas les habitudes, on leur donne enfin un cadre fiable.
           </p>
           <p className="text-sm text-slate-400 sm:text-base">
-            Wenze part de la réalité des jeunes de Goma : le téléphone est
-            déjà l’outil de travail. On ajoute juste une couche de transparence,
-            de sécurité et de réputation, sans compliquer la vie.
+            Wenze part de la réalité des jeunes de Goma : le téléphone est déjà
+            l’outil de travail. On ajoute juste une couche de transparence, de
+            sécurité et de réputation, sans compliquer la vie.
           </p>
         </div>
 
@@ -55,9 +55,7 @@ export default function FeatureGrid() {
               <h3 className="text-sm font-semibold text-slate-100">
                 {f.title}
               </h3>
-              <p className="text-xs leading-relaxed text-slate-400">
-                {f.desc}
-              </p>
+              <p className="text-xs leading-relaxed text-slate-400">{f.desc}</p>
             </div>
           ))}
         </div>

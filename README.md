@@ -1,73 +1,29 @@
-# React + TypeScript + Vite
+# WenzeChain Monorepo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **WenzeChain** est une marketplace décentralisée basée sur la blockchain **Cardano**. Elle connecte les vendeurs indépendants avec les jeunes acheteurs, fonctionnant comme un "Bon Coin" sécurisé par la blockchain.
 
-Currently, two official plugins are available:
+![CI Status](https://github.com/votre-org/wenzechain/actions/workflows/ci.yml/badge.svg)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🏗 Architecture Technique
 
-## React Compiler
+Ce projet utilise une architecture **Monorepo** gérée par [Turborepo](https://turbo.build/) et [pnpm](https://pnpm.io/).
+La particularité de ce monorepo est l'**isolation stricte** : il n'y a pas de dépendances partagées (pas de dossier `packages/`). Chaque application est autonome pour garantir la stabilité.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Les Applications
 
-## Expanding the ESLint configuration
+| Dossier | Type | Stack Technique | Description |
+| :--- | :--- | :--- | :--- |
+| `apps/web` | Frontend | **React + JavaScript** (Vite) | Le portail web pour les acheteurs et vendeurs. |
+| `apps/mobile` | Mobile | **React Native + TypeScript** | Application mobile (iOS/Android) avec NativeWind. |
+| `apps/backend` | API | **Node.js + TypeScript** | API Backend connectée à Supabase et Cardano. |
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Installation et Démarrage
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Prérequis
+- **Node.js** >= 18
+- **pnpm** >= 9 (requis pour la gestion des workspaces)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 1. Installation des dépendances
+À la racine du projet :
+```bash
+pnpm install
